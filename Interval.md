@@ -776,6 +776,34 @@ An interval suitable for slicing `collection`. The returned interval is *not* gu
 
 ## Operators
 
+### `∈`
+
+``` swift
+@inlinable
+	public static func ∈ (_ possibleMember: Member, _ interval: Self) -> Bool 
+```
+
+### `∉`
+
+``` swift
+@inlinable
+	public static func ∉ (_ possibleMember: Member, _ interval: Self) -> Bool 
+```
+
+### `∋`
+
+``` swift
+@inlinable
+	public static func ∋ (_ interval: Self, _ possibleMember: Member) -> Bool 
+```
+
+### `∌`
+
+``` swift
+@inlinable
+	public static func ∌ (_ interval: Self, _ possibleMember: Member) -> Bool 
+```
+
 ### `~=`
 
 Returns a Boolean value indicating whether a value is included in an interval.
